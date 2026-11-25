@@ -1,5 +1,7 @@
 # VAOS — Video Analytics Operating System
 
+Current documented release: **[v1.2.18](https://github.com/indipranisha/VAOS/releases/tag/v1.2.18)**. See [[Release-1.2.18]] and [[Training-and-review]].
+
 VAOS is a self-hosted, local-first video analytics application for camera monitoring, object detection, tracking, dataset preparation and custom model training. Processing and application records are managed on the VAOS host.
 
 ## Creator and community
@@ -11,7 +13,7 @@ VAOS was originally created by Prateek Dubey and is developed with contributions
 - [Creator website](https://prateekdubey.in)
 - [LinkedIn](https://www.linkedin.com/in/progressiveprateek)
 - [Source repository](https://github.com/indipranisha/VAOS)
-- [Contribution guide](https://github.com/indipranisha/VAOS/blob/main/CONTRIBUTING.md)
+- [Contribution guide](https://github.com/indipranisha/VAOS/blob/v1.2.18/CONTRIBUTING.md)
 
 Community contributions include code, reviews, testing, documentation and usability improvements. Creator attribution complements contributor credits and existing copyright notices.
 
@@ -32,7 +34,7 @@ Availability depends on the installed version, optional dependencies and hardwar
 
 ## Getting started
 
-1. Read the [installation guide](https://github.com/indipranisha/VAOS/blob/main/docs/INSTALLATION.md) and select the instructions for your operating system.
+1. Read the [installation guide](https://github.com/indipranisha/VAOS/blob/v1.2.18/docs/INSTALLATION.md) and select the instructions for your operating system.
 2. Install the required Python environment and dependencies for your chosen release.
 3. Start VAOS using the launcher supplied with that version. Keep the launcher running while using the application.
 4. Open the dashboard address printed by the launcher and sign in with your configured administrator credentials.
@@ -52,14 +54,14 @@ Human review distinguishes confirmed/corrected samples from rejected or unresolv
 
 ## Hardware and telemetry
 
-VAOS supports CPU execution and conditional accelerator use, including NVIDIA CUDA and Apple MPS where the installed dependencies and runtime support them. Telemetry varies by operating system and device. Missing temperature or utilization measurements should be treated as unavailable, not as zero. Consult the [platform support matrix](https://github.com/indipranisha/VAOS/blob/main/docs/PLATFORM_SUPPORT.md) for validation boundaries.
+VAOS supports CPU execution and conditional accelerator use, including NVIDIA CUDA and Apple MPS where the installed dependencies and runtime support them. Telemetry varies by operating system and device. Missing temperature or utilization measurements should be treated as unavailable, not as zero. Consult the [platform support matrix](https://github.com/indipranisha/VAOS/blob/v1.2.18/docs/PLATFORM_SUPPORT.md) for validation boundaries.
 
 ## API and AI-agent access
 
 Configure integrations in **Settings → API and AI agent access**. Grant only the endpoint groups and access required by the client. Keep tokens private and out of repositories and screenshots. MCP is an optional local stdio bridge; its operations follow the application's live policy and approval requirements.
 
-- [API guide](https://github.com/indipranisha/VAOS/blob/main/docs/API.md)
-- [MCP guide](https://github.com/indipranisha/VAOS/blob/main/docs/MCP.md)
+- [API guide](https://github.com/indipranisha/VAOS/blob/v1.2.18/docs/API.md)
+- [MCP guide](https://github.com/indipranisha/VAOS/blob/v1.2.18/docs/MCP.md)
 
 ## Versions and updates
 
@@ -79,8 +81,8 @@ For production deployment, follow the repository's deployment and security docum
 
 - [Documentation index](https://github.com/indipranisha/VAOS/tree/main/docs)
 - [Report an issue](https://github.com/indipranisha/VAOS/issues)
-- [Security policy](https://github.com/indipranisha/VAOS/blob/main/SECURITY.md)
-- [Contribution guide](https://github.com/indipranisha/VAOS/blob/main/CONTRIBUTING.md)
+- [Security policy](https://github.com/indipranisha/VAOS/blob/v1.2.18/SECURITY.md)
+- [Contribution guide](https://github.com/indipranisha/VAOS/blob/v1.2.18/CONTRIBUTING.md)
 
 When reporting problems, include the installed and running versions, operating system, reproduction steps and redacted logs. Do not include passwords, API tokens, camera tokens or personal data.
 
