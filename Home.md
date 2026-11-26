@@ -1,6 +1,6 @@
 # VAOS — Video Analytics Operating System
 
-Current documented release: **[v1.2.18](https://github.com/indipranisha/VAOS/releases/tag/v1.2.18)**. See [[Release-1.2.18]] and [[Training-and-review]].
+Current documented release: **[v1.3.3](https://github.com/indipranisha/VAOS/releases/tag/v1.3.3)**. See [[Release-1.3.3]], [[Training-and-review]] and [[Daksh-AI]].
 
 VAOS is a self-hosted, local-first video analytics application for camera monitoring, object detection, tracking, dataset preparation and custom model training. Processing and application records are managed on the VAOS host.
 
@@ -13,7 +13,7 @@ VAOS was originally created by Prateek Dubey and is developed with contributions
 - [Creator website](https://prateekdubey.in)
 - [LinkedIn](https://www.linkedin.com/in/progressiveprateek)
 - [Source repository](https://github.com/indipranisha/VAOS)
-- [Contribution guide](https://github.com/indipranisha/VAOS/blob/v1.2.18/CONTRIBUTING.md)
+- [Contribution guide](https://github.com/indipranisha/VAOS/blob/v1.3.3/CONTRIBUTING.md)
 
 Community contributions include code, reviews, testing, documentation and usability improvements. Creator attribution complements contributor credits and existing copyright notices.
 
@@ -23,7 +23,9 @@ Community contributions include code, reviews, testing, documentation and usabil
 | --- | --- |
 | Control room | Camera health, events and operational controls |
 | Video review | Review recorded video through the application workflow |
-| ML training | Collect and review object samples, select prepared data and train a custom detector |
+| Detection | Collect live samples, confirm labels and inspect/export class distribution |
+| ML training | Select prepared data and train through the full-width ML TRAINING workspace |
+| Daksh-AI | Control the adviser engine, preflight recommendations, supervision and calibration |
 | Dataset preparation | Import and validate supported datasets before training |
 | Tracking rules | Configure camera-scoped object count and dwell rules |
 | Hardware | Inspect available CPU/GPU information and measured telemetry |
@@ -34,13 +36,13 @@ Availability depends on the installed version, optional dependencies and hardwar
 
 ## Getting started
 
-1. Read the [installation guide](https://github.com/indipranisha/VAOS/blob/v1.2.18/docs/INSTALLATION.md) and select the instructions for your operating system.
+1. Read the [installation guide](https://github.com/indipranisha/VAOS/blob/v1.3.3/docs/INSTALLATION.md) and select the instructions for your operating system.
 2. Install the required Python environment and dependencies for your chosen release.
 3. Start VAOS using the launcher supplied with that version. Keep the launcher running while using the application.
 4. Open the dashboard address printed by the launcher and sign in with your configured administrator credentials.
 5. Configure cameras, inspect hardware availability and begin reviewing samples or preparing datasets.
 
-The 1.2 development line includes the cross-platform `start_vaos.py` launcher. It selects an available dashboard port matching `8xx0` (xx from 11 to 99), unless an explicit admin port is supplied. Follow the printed URL; do not assume port 8000. The camera service normally uses port 8001.
+The stable release includes the cross-platform `start_vaos.py` launcher. It selects an available dashboard port matching `8xx0` (xx from 11 to 99), unless an explicit admin port is supplied. Follow the printed URL; do not assume port 8000. The camera service normally uses port 8001.
 
 ## Dataset and training workflow
 
@@ -54,20 +56,20 @@ Human review distinguishes confirmed/corrected samples from rejected or unresolv
 
 ## Hardware and telemetry
 
-VAOS supports CPU execution and conditional accelerator use, including NVIDIA CUDA and Apple MPS where the installed dependencies and runtime support them. Telemetry varies by operating system and device. Missing temperature or utilization measurements should be treated as unavailable, not as zero. Consult the [platform support matrix](https://github.com/indipranisha/VAOS/blob/v1.2.18/docs/PLATFORM_SUPPORT.md) for validation boundaries.
+VAOS supports CPU execution and conditional accelerator use, including NVIDIA CUDA and Apple MPS where the installed dependencies and runtime support them. Telemetry varies by operating system and device. Missing temperature or utilization measurements should be treated as unavailable, not as zero. Consult the [platform support matrix](https://github.com/indipranisha/VAOS/blob/v1.3.3/docs/PLATFORM_SUPPORT.md) for validation boundaries.
 
 ## API and AI-agent access
 
 Configure integrations in **Settings → API and AI agent access**. Grant only the endpoint groups and access required by the client. Keep tokens private and out of repositories and screenshots. MCP is an optional local stdio bridge; its operations follow the application's live policy and approval requirements.
 
-- [API guide](https://github.com/indipranisha/VAOS/blob/v1.2.18/docs/API.md)
-- [MCP guide](https://github.com/indipranisha/VAOS/blob/v1.2.18/docs/MCP.md)
+- [API guide](https://github.com/indipranisha/VAOS/blob/v1.3.3/docs/API.md)
+- [MCP guide](https://github.com/indipranisha/VAOS/blob/v1.3.3/docs/MCP.md)
 
 ## Versions and updates
 
 Use [GitHub Releases](https://github.com/indipranisha/VAOS/releases) and release notes to identify published versions. A development branch or locally incremented version is not necessarily a published release.
 
-The local 1.2.5 development implementation adds background stable-release checks, a dismissible banner and links to release instructions. Installation remains manual; one-click installation and rollback are not yet enabled. These changes may not be present on the default branch or in a published release.
+The stable release provides background stable-release checks, a dismissible banner and links to release instructions. Installation remains manual; one-click installation and rollback are not yet enabled. Use the v1.3.3 tag for this release; the default branch can describe a separate development snapshot.
 
 Finish active jobs and preserve local changes before upgrading. Back up configuration and application data, follow the selected release's installation instructions, then verify service health. A running process can retain an older backend version until restarted.
 
@@ -79,10 +81,10 @@ For production deployment, follow the repository's deployment and security docum
 
 ## Help and contribution
 
-- [Documentation index](https://github.com/indipranisha/VAOS/tree/main/docs)
+- [Documentation index](https://github.com/indipranisha/VAOS/tree/v1.3.3/docs)
 - [Report an issue](https://github.com/indipranisha/VAOS/issues)
-- [Security policy](https://github.com/indipranisha/VAOS/blob/v1.2.18/SECURITY.md)
-- [Contribution guide](https://github.com/indipranisha/VAOS/blob/v1.2.18/CONTRIBUTING.md)
+- [Security policy](https://github.com/indipranisha/VAOS/blob/v1.3.3/SECURITY.md)
+- [Contribution guide](https://github.com/indipranisha/VAOS/blob/v1.3.3/CONTRIBUTING.md)
 
 When reporting problems, include the installed and running versions, operating system, reproduction steps and redacted logs. Do not include passwords, API tokens, camera tokens or personal data.
 
