@@ -16,6 +16,6 @@ The local historical rebuild used 223 epochs from eight runs and produced a roug
 
 The Training API/MCP group exposes engine start/stop, history status/import/retraining, policy, jobs, schedules, registry and incidents. MCP writes require exact-request human approval. Read-only access cannot perform mutations.
 
-[Guide](https://github.com/indipranisha/VAOS/blob/v1.3.3/docs/DAKSH_AI.md) · [FRS](https://github.com/indipranisha/VAOS/blob/v1.3.3/docs/TRAINING_ADVISER_FRS.md) · [SRS](https://github.com/indipranisha/VAOS/blob/v1.3.3/docs/TRAINING_ADVISER_SRS.md)
+[Guide](https://github.com/indipranisha/VAOS/blob/v1.3.24/docs/DAKSH_AI.md) · [FRS](https://github.com/indipranisha/VAOS/blob/v1.3.24/docs/TRAINING_ADVISER_FRS.md) · [SRS](https://github.com/indipranisha/VAOS/blob/v1.3.24/docs/TRAINING_ADVISER_SRS.md)
 
-[[Home]] · [[Release-1.3.3]] · [[Training-and-review]]
+[[Home]] · [[Release-1.3.24]] · [[Training-and-review]]

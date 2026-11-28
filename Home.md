@@ -1,6 +1,6 @@
 # VAOS — Video Analytics Operating System
 
-Current documented release: **[v1.3.3](https://github.com/indipranisha/VAOS/releases/tag/v1.3.3)**. See [[Release-1.3.3]], [[Training-and-review]] and [[Daksh-AI]].
+Current documented release: **[v1.3.24](https://github.com/indipranisha/VAOS/releases/tag/v1.3.24)**. See [[Release-1.3.24]], [[Training-and-review]] and [[Daksh-AI]].
 
 VAOS is a self-hosted, local-first video analytics application for camera monitoring, object detection, tracking, dataset preparation and custom model training. Processing and application records are managed on the VAOS host.
 
@@ -13,7 +13,7 @@ VAOS was originally created by Prateek Dubey and is developed with contributions
 - [Creator website](https://prateekdubey.in)
 - [LinkedIn](https://www.linkedin.com/in/progressiveprateek)
 - [Source repository](https://github.com/indipranisha/VAOS)
-- [Contribution guide](https://github.com/indipranisha/VAOS/blob/v1.3.3/CONTRIBUTING.md)
+- [Contribution guide](https://github.com/indipranisha/VAOS/blob/v1.3.24/CONTRIBUTING.md)
 
 Community contributions include code, reviews, testing, documentation and usability improvements. Creator attribution complements contributor credits and existing copyright notices.
 
@@ -36,7 +36,7 @@ Availability depends on the installed version, optional dependencies and hardwar
 
 ## Getting started
 
-1. Read the [installation guide](https://github.com/indipranisha/VAOS/blob/v1.3.3/docs/INSTALLATION.md) and select the instructions for your operating system.
+1. Read the [installation guide](https://github.com/indipranisha/VAOS/blob/v1.3.24/docs/INSTALLATION.md) and select the instructions for your operating system.
 2. Install the required Python environment and dependencies for your chosen release.
 3. Start VAOS using the launcher supplied with that version. Keep the launcher running while using the application.
 4. Open the dashboard address printed by the launcher and sign in with your configured administrator credentials.
@@ -56,20 +56,20 @@ Human review distinguishes confirmed/corrected samples from rejected or unresolv
 
 ## Hardware and telemetry
 
-VAOS supports CPU execution and conditional accelerator use, including NVIDIA CUDA and Apple MPS where the installed dependencies and runtime support them. Telemetry varies by operating system and device. Missing temperature or utilization measurements should be treated as unavailable, not as zero. Consult the [platform support matrix](https://github.com/indipranisha/VAOS/blob/v1.3.3/docs/PLATFORM_SUPPORT.md) for validation boundaries.
+VAOS supports CPU execution and conditional accelerator use, including NVIDIA CUDA and Apple MPS where the installed dependencies and runtime support them. Telemetry varies by operating system and device. Missing temperature or utilization measurements should be treated as unavailable, not as zero. Consult the [platform support matrix](https://github.com/indipranisha/VAOS/blob/v1.3.24/docs/PLATFORM_SUPPORT.md) for validation boundaries.
 
 ## API and AI-agent access
 
 Configure integrations in **Settings → API and AI agent access**. Grant only the endpoint groups and access required by the client. Keep tokens private and out of repositories and screenshots. MCP is an optional local stdio bridge; its operations follow the application's live policy and approval requirements.
 
-- [API guide](https://github.com/indipranisha/VAOS/blob/v1.3.3/docs/API.md)
-- [MCP guide](https://github.com/indipranisha/VAOS/blob/v1.3.3/docs/MCP.md)
+- [API guide](https://github.com/indipranisha/VAOS/blob/v1.3.24/docs/API.md)
+- [MCP guide](https://github.com/indipranisha/VAOS/blob/v1.3.24/docs/MCP.md)
 
 ## Versions and updates
 
 Use [GitHub Releases](https://github.com/indipranisha/VAOS/releases) and release notes to identify published versions. A development branch or locally incremented version is not necessarily a published release.
 
-The stable release provides background stable-release checks, a dismissible banner and links to release instructions. Installation remains manual; one-click installation and rollback are not yet enabled. Use the v1.3.3 tag for this release; the default branch can describe a separate development snapshot.
+The stable release provides background stable-release checks, a dismissible banner and links to release instructions. Installation remains manual; one-click installation and rollback are not yet enabled. Use the v1.3.24 tag for this release; the default branch can describe a separate development snapshot.
 
 Finish active jobs and preserve local changes before upgrading. Back up configuration and application data, follow the selected release's installation instructions, then verify service health. A running process can retain an older backend version until restarted.
 
@@ -81,13 +81,33 @@ For production deployment, follow the repository's deployment and security docum
 
 ## Help and contribution
 
-- [Documentation index](https://github.com/indipranisha/VAOS/tree/v1.3.3/docs)
+- [Documentation index](https://github.com/indipranisha/VAOS/tree/v1.3.24/docs)
 - [Report an issue](https://github.com/indipranisha/VAOS/issues)
-- [Security policy](https://github.com/indipranisha/VAOS/blob/v1.3.3/SECURITY.md)
-- [Contribution guide](https://github.com/indipranisha/VAOS/blob/v1.3.3/CONTRIBUTING.md)
+- [Security policy](https://github.com/indipranisha/VAOS/blob/v1.3.24/SECURITY.md)
+- [Contribution guide](https://github.com/indipranisha/VAOS/blob/v1.3.24/CONTRIBUTING.md)
 
 When reporting problems, include the installed and running versions, operating system, reproduction steps and redacted logs. Do not include passwords, API tokens, camera tokens or personal data.
 
 ## License
 
 Consult the **LICENSE file for the exact release or branch you use**. This wiki does not override the license distributed with the software. Third-party models, datasets and dependencies have their own terms.
+
+## Current release operations
+
+- [[Release-1.3.24]] — changes, reasons, upgrade steps and validation boundaries.
+- [[Storage-and-sample-management]] — sample/disk limits and date-based cleanup or external transfer.
+- [[API-and-MCP]] — scoped access, 30 tools and per-write human approval.
+- [[Validation-and-security]] — reproducible checks and deployment acceptance.
+
+The repository's canonical development branch is `main`. Use the `v1.3.24` tag
+for an exact deployment. Both former branch histories and prior release tags are
+preserved. Do not update a running training process in place: finish or checkpoint
+it, back up the data, then restart in a maintenance window.
+
+## Preserved project history
+
+All former development branches are retained in the ancestry of `main`.
+The [historical 1.1.0 community white paper](https://github.com/indipranisha/VAOS/blob/addffdaaea8b852e09c5bd97c944fda798c064ee/docs/VAOS_WHITE_PAPER.md)
+is available at its immutable commit. It describes that older candidate and its
+then-current license; use the current release guides and AGPL-3.0-only license
+for 1.3.24.

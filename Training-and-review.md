@@ -26,4 +26,4 @@ Run only one GPU training job at a time. The updated standalone helper participa
 
 GPU training uses bounded image workers and memory-aware batch defaults. High RAM allocation alone does not guarantee higher throughput. Keep headroom for the operating system. CPU video analysis can compete with training for CPU and memory resources.
 
-[[Home]] · [[Release-1.3.3]]
+[[Home]] · [[Release-1.3.24]]
