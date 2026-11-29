@@ -1,4 +1,4 @@
-# Training and review — 1.3.3
+# Training and review — 1.3.27
 
 ## Detection page
 
@@ -12,7 +12,7 @@ Approve, Reject, Correct label, Don’t know and Save for later are available in
 
 ## ML TRAINING
 
-The former “03 / TRAIN / Custom detector” card is now **ML TRAINING** and fills the training workspace width. Dataset readiness and training maturity remain above it. Collection/review data still feeds the same training APIs.
+The **TRAINING** card uses two columns on desktop and stacks on mobile. Reviewed sample readiness, installed model validation and available datasets occupy three columns in the top desktop row. The batch slider requests 1–10 images for the next run; safety constraints may reduce an incompatible request. Collection/review data still feeds the same training APIs.
 
 ## Status refresh and ETAs
 
@@ -26,4 +26,4 @@ Run only one GPU training job at a time. The updated standalone helper participa
 
 GPU training uses bounded image workers and memory-aware batch defaults. High RAM allocation alone does not guarantee higher throughput. Keep headroom for the operating system. CPU video analysis can compete with training for CPU and memory resources.
 
-[[Home]] · [[Release-1.3.24]]
+[[Home]] · [[Release-1.3.27]]

@@ -1,4 +1,4 @@
-# Storage and sample management — 1.3.24
+# Storage and sample management — 1.3.27
 
 Open the account menu → Settings → Storage. Wait for a measured usage snapshot
 before changing limits. If measurements fail or the backend is older, save stays
@@ -30,5 +30,5 @@ Active detector training blocks removal/transfer. SQLite pages become reusable
 after deletion; physical file size need not shrink immediately. There is no
 automatic VACUUM or archive reimport. Job status and preview tokens are process-local.
 
-Read the detailed [storage policy](https://github.com/indipranisha/VAOS/blob/v1.3.24/docs/STORAGE.md)
-and [range/archive contract](https://github.com/indipranisha/VAOS/blob/v1.3.24/docs/SAMPLE_STORAGE.md).
+Read the detailed [storage policy](https://github.com/indipranisha/VAOS/blob/v1.3.27/docs/STORAGE.md)
+and [range/archive contract](https://github.com/indipranisha/VAOS/blob/v1.3.27/docs/SAMPLE_STORAGE.md).
